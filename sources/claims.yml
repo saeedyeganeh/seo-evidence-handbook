@@ -2812,3 +2812,324 @@
   source: https://github.com/saeedyeganeh/seo-evidence-handbook/blob/main/chapters/12-technical-seo.md
   locator: "Section 12.6"
   checked: 2026-11-26
+
+- id: c13-001
+  chapter: 13
+  claim: "Core updates are significant, broad changes to Google's search algorithms and systems, made several times a year, with notice given on the list of ranking updates."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Introduction"
+  checked: 2026-12-04
+  note: "Read from the page's .md.txt copy."
+
+- id: c13-002
+  chapter: 13
+  claim: "Most sites do not need to worry about core updates and may not notice one."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Introduction"
+  checked: 2026-12-04
+
+- id: c13-003
+  chapter: 13
+  claim: "Core updates are broad, do not target specific sites or pages, and a page that moves down is not necessarily bad because other pages may now be a better fit."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "How core updates work"
+  checked: 2026-12-04
+
+- id: c13-004
+  chapter: 13
+  claim: "Google continually makes smaller core updates; they are not announced because they are not widely noticeable, and are another way improved content can rise."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "How long does it take to see an effect in Search results"
+  checked: 2026-12-04
+
+- id: c13-005
+  chapter: 13
+  claim: "The Search Central changelog records that a section on smaller core updates was added to the core updates documentation on 2025-12-09."
+  label: Official
+  source: https://developers.google.com/search/updates
+  locator: "Entry 'Adding a section on smaller core updates', December 9"
+  checked: 2026-12-04
+  note: "Year inferred from the entry's position in the changelog listing (after January 2026 entries)."
+
+- id: c13-006
+  chapter: 13
+  claim: "A manual action is issued when a human reviewer determines that pages on a site do not comply with Google's spam policies; the owner is notified in the Manual actions report and the Search Console message center."
+  label: Official
+  source: https://support.google.com/webmasters/answer/9044175?hl=en
+  locator: "What is a manual action?"
+  checked: 2026-11-30
+
+- id: c13-007
+  chapter: 13
+  claim: "Most manual actions result in pages or sites being ranked lower or omitted from results, without any visual indication to the user."
+  label: Official
+  source: https://support.google.com/webmasters/answer/9044175?hl=en
+  locator: "What is a manual action?"
+  checked: 2026-11-30
+
+- id: c13-008
+  chapter: 13
+  claim: "Google publishes pre-announcements, rollout start dates and completion notices on the Search Status Dashboard, which has an Atom feed; major updates are also posted on the Search Central blog and documentation changelog."
+  label: Official
+  source: https://developers.google.com/search/docs/ranking/stay-informed
+  locator: "Track confirmed updates and pre-announcements"
+  checked: 2026-12-04
+  note: "Read from a regional copy (.md.txt) of the page; the changelog records the page as added 2026-11-24."
+
+- id: c13-009
+  chapter: 13
+  claim: "Google gives notice for actionable policy changes and for significant ranking changes such as core updates."
+  label: Official
+  source: https://developers.google.com/search/docs/ranking/stay-informed
+  locator: "When we give notice"
+  checked: 2026-12-04
+
+- id: c13-010
+  chapter: 13
+  claim: "For changes where UK users may see a significant ranking shift, Google gives advance notice in line with the CMA's fair ranking conduct requirements."
+  label: Official
+  source: https://developers.google.com/search/docs/ranking/stay-informed
+  locator: "When we give notice"
+  checked: 2026-12-04
+
+- id: c13-011
+  chapter: 13
+  claim: "The dashboard entry for the December 2025 core update is dated 11 Dec 2025 09:25 PST and says the rollout may take up to 3 weeks."
+  label: Official
+  source: https://status.search.google.com/incidents/DsirqJ1gpPRgVQeccPRv
+  locator: "Incident entry"
+  checked: 2026-12-04
+  note: "Read as a search-result excerpt of the entry."
+
+- id: c13-012
+  chapter: 13
+  claim: "The dashboard entry for the March 2026 core update is dated 27 Mar 2026 02:14 PDT and says the rollout may take up to 2 weeks."
+  label: Official
+  source: https://status.search.google.com/incidents/7eTbAa2jWdToLkraZj5y
+  locator: "Incident entry"
+  checked: 2026-12-04
+  note: "Read as a search-result excerpt of the entry."
+
+- id: c13-013
+  chapter: 13
+  claim: "The dashboard entry for the November 2026 core update is dated 10 Nov 2026 10:07 PST, applies globally and to all languages, and says the rollout may take up to 2 weeks."
+  label: Official
+  source: https://status.search.google.com/incidents/WLxcJyC6jMWMfryxsKMc
+  locator: "Incident entry"
+  checked: 2026-12-04
+  note: "Start entry only; the completion note is reported by press (c13-016)."
+
+- id: c13-014
+  chapter: 13
+  claim: "The March 2026 core update ran from 27 March to 8 April 2026, 12 days 4 hours."
+  label: Secondhand
+  source: https://www.seroundtable.com/google-march-2026-core-update-complete-41145.html
+  also: https://www.searchenginejournal.com/google-confirms-march-2026-core-update-is-complete/571459/
+  locator: "Article body"
+  checked: 2026-12-04
+  note: "Press reports of the dashboard's completion note."
+
+- id: c13-015
+  chapter: 13
+  claim: "The May 2026 core update ran from 21 May to 2 June 2026, reported as about 12 days (11 days 21 hours)."
+  label: Secondhand
+  source: https://www.seroundtable.com/google-may-2026-core-update-done-41435.html
+  also: https://searchenginejournal.com/googles-may-core-update-complete-after-volatile-rollout/577704
+  locator: "Article body"
+  checked: 2026-12-04
+  note: "Outlets differ slightly in rounding."
+
+- id: c13-016
+  chapter: 13
+  claim: "The November 2026 core update ran from 10 November to 24 November 2026, just under 14 days."
+  label: Secondhand
+  source: https://seroundtable.com/google-november-2026-core-update-done-42571.html
+  also: https://searchenginejournal.com/google-november-2026-core-update-complete/598751
+  locator: "Article body"
+  checked: 2026-12-04
+
+- id: c13-017
+  chapter: 13
+  claim: "The December 2025 core update ran from 11 December to 29 December 2025, 18 days."
+  label: Secondhand
+  source: https://searchenginejournal.com/googles-may-core-update-complete-after-volatile-rollout/577704
+  locator: "List of recent core update durations"
+  checked: 2026-12-04
+
+- id: c13-018
+  chapter: 13
+  claim: "The March 2026 spam update ran on 24-25 March and finished in under 20 hours, the shortest confirmed spam update on the dashboard; the core update followed on 27 March."
+  label: Secondhand
+  source: https://www.searchenginejournal.com/google-confirms-march-2026-core-update-is-complete/571459/
+  locator: "Article body"
+  checked: 2026-12-04
+
+- id: c13-019
+  chapter: 13
+  claim: "A September 2026 spam update finished on 8 October 2026 after two weeks."
+  label: Secondhand
+  source: https://www.searchenginejournal.com/why-google-search-updates-cannot-be-judged-during-early-rollout/591345/
+  locator: "Article body"
+  checked: 2026-12-04
+  note: "Mentioned in passing in an opinion article."
+
+- id: c13-020
+  chapter: 13
+  claim: "SEO consultant Glenn Gabe dated the visible impact of the November 2026 core update to 13 November, three days after rollout began."
+  label: Experience
+  source: https://searchenginejournal.com/google-november-2026-core-update-complete/598751
+  locator: "Section 'What SEO Professionals Noticed'"
+  checked: 2026-12-04
+  note: "Practitioner observation as reported by SEJ; original post not checked."
+
+- id: c13-021
+  chapter: 13
+  claim: "After a core update, confirm on the Search Status Dashboard that it has finished and note the start and end dates."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Check if there's a traffic drop in Search Console, step 1"
+  checked: 2026-12-04
+
+- id: c13-022
+  chapter: 13
+  claim: "Google recommends waiting at least a full week after a core update completes, then comparing that week with the week before the update started."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Step 2"
+  checked: 2026-12-04
+
+- id: c13-023
+  chapter: 13
+  claim: "A small drop (position 2 to 4) needs no drastic action and Google recommends not changing content that already performs well; a large drop (position 4 to 29) calls for a deeper assessment."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Step 3"
+  checked: 2026-12-04
+
+- id: c13-024
+  chapter: 13
+  claim: "Google recommends analysing different search types (Web Search, Images, Video, News) separately."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Step 4"
+  checked: 2026-12-04
+
+- id: c13-025
+  chapter: 13
+  claim: "After a sustained large drop, Google points to a whole-site self-assessment of whether content is helpful, reliable and people-first, advises objectivity and outside reviewers, and suggests examining the most affected pages."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Assessing a large drop in position"
+  checked: 2026-12-04
+
+- id: c13-026
+  chapter: 13
+  claim: "Google advises avoiding quick-fix changes, making meaningful and sustainable improvements, and treating deletion as a last resort; wanting to delete whole sections suggests they were made for search engines first."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "Things to keep in mind when making changes"
+  checked: 2026-12-04
+
+- id: c13-027
+  chapter: 13
+  claim: "Changes can take effect in a few days, but it could take several months for Google's systems to confirm a site now produces helpful, reliable content; no effect after a few months may mean waiting for the next core update."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "How long does it take to see an effect in Search results"
+  checked: 2026-12-04
+
+- id: c13-028
+  chapter: 13
+  claim: "Google says there is no guarantee that changes will have a noticeable impact, and that positions are not static because user expectations and the web keep changing, causing both gains and drops."
+  label: Official
+  source: https://developers.google.com/search/docs/appearance/core-updates
+  locator: "How long does it take to see an effect in Search results"
+  checked: 2026-12-04
+
+- id: c13-029
+  chapter: 13
+  claim: "Search Engine Land reported a Google LinkedIn post saying some recovery may occur between core updates but the biggest changes tend to follow another core update."
+  label: Secondhand
+  source: https://searchengineland.com/google-may-2026-core-update-rollout-is-now-complete-479119
+  locator: "Section 'What Google is saying'"
+  checked: 2026-12-04
+  note: "Original LinkedIn post not checked."
+
+- id: c13-030
+  chapter: 13
+  claim: "On 24 Nov 2026 at 07:03 PT Google pre-announced a December 2026 core update focused on understanding and ranking relevant content (including longer, more complex questions) and on personalised results, applying to all locations and languages, scheduled for December 2026, with no start date or rollout length."
+  label: Secondhand
+  source: https://www.searchenginejournal.com/google-december-2026-core-update/598760/
+  locator: "Article body, quoting the dashboard entry"
+  checked: 2026-12-04
+  note: "Dashboard entry itself could not be opened in this check."
+
+- id: c13-031
+  chapter: 13
+  claim: "Google's March, May and November 2026 core update entries gave a rollout window but no stated focus; the December notice came at least a week before the rollout."
+  label: Secondhand
+  source: https://www.searchenginejournal.com/google-december-2026-core-update/598760/
+  locator: "Section 'How This Notice Compares With Earlier Ones'"
+  checked: 2026-12-04
+
+- id: c13-032
+  chapter: 13
+  claim: "As of 2 December 2026 the Search Status Dashboard had not reported a start for the December 2026 core update."
+  label: Secondhand
+  source: https://refineragency.com/insights/google-december-2026-core-update
+  locator: "Article body"
+  checked: 2026-12-04
+  note: "Status may have changed since; check the dashboard."
+
+- id: c13-033
+  chapter: 13
+  claim: "Search Engine Journal noted that the first full week after the November update included US Thanksgiving, Black Friday and Cyber Monday, that a December start could fall inside that window, and suggested marking dates with Search Console annotations."
+  label: Secondhand
+  source: https://www.searchenginejournal.com/google-december-2026-core-update/598760/
+  locator: "Section 'Why This Matters'"
+  checked: 2026-12-04
+
+- id: c13-034
+  chapter: 13
+  claim: "Rankings can move during a rollout and again before it ends, so mid-rollout readings are not results; when updates fall within days of each other one comparison window cannot separate their effects."
+  label: Inference
+  source: https://github.com/saeedyeganeh/seo-evidence-handbook/blob/main/chapters/13-timing-updates-and-recovery.md
+  locator: "Sections 13.3, 13.4"
+  checked: 2026-12-04
+
+- id: c13-035
+  chapter: 13
+  claim: "To fix a manual action, fix all affected pages (no partial return), make sure Google can reach them, then request review describing the issue, the steps taken and the outcome."
+  label: Official
+  source: https://support.google.com/webmasters/answer/9044175?hl=en
+  locator: "How do I fix the problem?"
+  checked: 2026-11-30
+
+- id: c13-036
+  chapter: 13
+  claim: "Most reconsideration reviews take several days or weeks, link-related ones may take longer, and an outstanding request should not be resubmitted."
+  label: Official
+  source: https://support.google.com/webmasters/answer/9044175?hl=en
+  locator: "How long will my reconsideration review take?"
+  checked: 2026-11-30
+
+- id: c13-037
+  chapter: 13
+  claim: "A 2013 Webmaster Central post said reconsideration requests are for manual spam actions and that a site affected only algorithmically has no manual action to revoke."
+  label: Official
+  source: https://webmasters.googleblog.com/2013/06/backlinks-and-reconsideration-requests.html
+  locator: "FAQ on algorithmic changes"
+  checked: 2026-12-04
+  note: "2013 post, read as a search-result excerpt only; current report page (c13-035) is the primary source."
+
+- id: c13-038
+  chapter: 13
+  claim: "The first check after a drop is the Manual actions report; if it is clear, a drop matching a core update is a ranking-system change, not a penalty to appeal, and recovery should be planned in months."
+  label: Inference
+  source: https://github.com/saeedyeganeh/seo-evidence-handbook/blob/main/chapters/13-timing-updates-and-recovery.md
+  locator: "Sections 13.1, 13.5, 13.7"
+  checked: 2026-12-04
